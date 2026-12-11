@@ -1,0 +1,20 @@
+{
+  "name": "easy-rent",
+  "version": "1.0.0",
+  "description": "Easy Rent in Claude: search and book airport transfers with a driver and Fast Track in Egypt, with live prices. Bundles Easy Rent's connector and a skill that runs a booking the right way: the real place first, the cars that fit, a price hold the customer agrees to, and payment by a secure link.",
+  "author": {
+    "name": "Easy Rent",
+    "url": "https://easyrentegypt.com"
+  },
+  "homepage": "https://easyrentegypt.com/en/book-with-ai",
+  "keywords": [
+    "travel",
+    "egypt",
+    "airport-transfer",
+    "fast-track",
+    "booking",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://easyrentegypt.com/en/privacy-policy",
+  "license": "MIT"
+}

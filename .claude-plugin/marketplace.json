@@ -1,0 +1,15 @@
+{
+  "name": "easy-rent",
+  "description": "Easy Rent's plugin for Claude: airport transfers with a driver and Fast Track in Egypt.",
+  "owner": {
+    "name": "Easy Rent",
+    "url": "https://easyrentegypt.com"
+  },
+  "plugins": [
+    {
+      "name": "easy-rent",
+      "source": "./",
+      "description": "Search and book airport transfers with a driver and Fast Track in Egypt, with live prices."
+    }
+  ]
+}
